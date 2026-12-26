@@ -2,7 +2,7 @@
 ### بوابتك الذكية للتعلم والتواصل بلغات العالم
 
 [![تحميل التطبيق](https://img.shields.io/badge/تحميل_تطبيق_رواق_(السواحيلية)-Android_APK-2ea44f?style=for-the-badge&logo=android)](https://github.com/BasairDEV/riwaq-downloads/releases/download/v1.4.0/riwaq-kiswahili.apk)
-[![الموقع الرسمي](https://img.shields.io/badge/الموقع_الرسمي-riwaq.bsair.dev-007ec6?style=for-the-badge&logo=google-chrome)](https://riwaq.bsair.dev)
+[![الموقع الرسمي](https://img.shields.io/badge/الموقع_الرسمي-riwaq.basair.dev-007ec6?style=for-the-badge&logo=google-chrome)](https://riwaq.basair.dev)
 [![تطوير](https://img.shields.io/badge/تطوير-بصائر_للحلول_الرقمية-111111?style=for-the-badge)](https://basair.dev)
 
 ---
@@ -29,7 +29,7 @@
 ## 📥 روابط التحميل والوصول المباشر
 
 * 📲 **تحميل تطبيق رواق لتعلم السواحيلية (الإصدار 1.4.0):** [اضغط هنا للتحميل المباشر (APK)](https://github.com/BasairDEV/riwaq-downloads/releases/download/v1.4.0/riwaq-kiswahili.apk)
-* 🌐 **الموقع الرسمي لتطبيق رواق:** [riwaq.bsair.dev](https://riwaq.bsair.dev)
+* 🌐 **الموقع الرسمي لتطبيق رواق:** [riwaq.basair.dev](https://riwaq.basair.dev)
 
 ---
 
